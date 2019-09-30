@@ -1,26 +1,26 @@
 
 
 
-Types of Recipes you can use in customcraft 2
+**Types of Recipes you can use in customcraft 2**
 
-CustomTabs 
+<**CustomTabs** 
 	This is used to create the customtabs used in the paths .
-CustomSizes:
+**CustomSizes:**
 This is used to customize the size of in game items and also custom items added by customcraft2.
-CustomFragments
+**CustomFragments**
 This can be used only on in game items to change the number of fragments needed to scan before its unlocked.
-CustomBioFuels
+**CustomBioFuels**
 This is used to customize the energy output numbers for ingame items for the bio reactor. 
-AliasRecipes
+**AliasRecipes**
 This is used to add new things to Subnautica that wasn't in the original game
-AddedRecipes
+**AddedRecipes**
 This is used to add a crafting recipe for items that are in the game but you can't craft.
-MovedRecipes
+**MovedRecipes**
 This is used to move recipes to a different fabricator or disable the select recipe  
-ModifiedRecipes
+**ModifiedRecipes**
 This is used to modify a recipe that already is in the game to whatever you want to use to craft it.
-Customfoods
+**Customfoods**
 This is used to make custom foods in the game of Subnautica with custom stats for food and water
-CustomFabricator
-Takes everything you can do in custom craft 2 and puts in it its own custom fabricator that can also have custom colors on the fabricator.
+**CustomFabricator**
+Takes everything you can do in custom craft 2 and puts in it its own custom fabricator that can also have custom colors on the fabricator.>
 
