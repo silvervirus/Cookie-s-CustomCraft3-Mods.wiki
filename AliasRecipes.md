@@ -9,6 +9,7 @@ Example 1
 
 ![](https://i.imgur.com/Ymx6hM4.jpg)
 Example 2 
+
 ![](https://i.imgur.com/Ihdtk78.jpg)
 Here is what the formatting for alias recipe 
 
