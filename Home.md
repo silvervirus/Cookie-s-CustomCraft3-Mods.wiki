@@ -6,7 +6,7 @@ Welcome how to Customcraft2 wiki!
 4.  	 AddedRecipes
 5.  	 MovedRecipes
 6.  	 ModifiedRecipes
-7.  	 Customfoods*       
+7.  	 Customfoods       
 8.       CustomFabricator
 9. 	 Understanding Customfab
 10.  	 Understanding Paths
