@@ -8,7 +8,7 @@ In this Chapter we will be creating our first new items in the game.
 Example 1 
 ![](https://i.imgur.com/Ymx6hM4.jpg)
 Example 2 
-https://i.imgur.com/Ihdtk78.jpg
+![](https://i.imgur.com/Ihdtk78.jpg)
 Here is what the formatting for alias recipe 
 
 * ItemID is the item id of the new custom item plus it also used for the asset image should use the same name as the itemID.
