@@ -3,8 +3,8 @@
 
 
 In this Chapter we will be creating our first new items in the game.
-. Open notepad
-. Copy one of the examples 
+* . Open notepad
+* . Copy one of the examples 
 Example 1 
 ![](https://i.imgur.com/Ymx6hM4.jpg)
 Example 2 
