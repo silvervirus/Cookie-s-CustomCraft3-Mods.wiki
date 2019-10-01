@@ -1,19 +1,19 @@
 
 
-AliasRecipes: 
-(
-    ItemID: chopstick;
-    DisplayName: "Chopstick";
-    Tooltip: "used for eating most Asian foods  ";
-    AmountCrafted: 1;
-    Ingredients: 
-    (
-        ItemID: Titanium ;
-        Required: 1;
-    );
+`AliasRecipes: `
+`(`
+    `ItemID: chopstick;`
+    `DisplayName: "Chopstick";`
+    `Tooltip: "used for eating most Asian foods  ";`
+    `AmountCrafted: 1;`
+    `Ingredients: `
+    `(`
+        `ItemID: Titanium ;`
+        `Required: 1;`
+    `);`
     
-    Path: Fabricator/Personal/Tools;
-);
+    `Path: Fabricator/Personal/Tools;`
+`);`
 
 As you see our itemid is chopstick so when we go to get an asset we will need to name it chopstick
 And the ingredients only has Titanium needed to craft it . 
