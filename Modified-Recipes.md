@@ -8,7 +8,7 @@ This is used to modify a recipe that already is in the game to whatever you want
 * **LinkeditemedID**: this is ether a real in game item or a customitem depending what you put when you craft it, it gives you that linked item .
 * **Required:** is how many of the ingredient is need when crafting
 
-**Adding Ingredients **
+**Adding Ingredients**
 
 ![](https://i.imgur.com/S7cZHE1.jpg)
 
