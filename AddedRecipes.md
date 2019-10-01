@@ -11,7 +11,7 @@ Example: nutrientblock
 
 As you see the nutrientblock is in the game but you can't craft it using added recipes you can make it have a recipes and also which tab it will show up in the fabricator 
 
-* **ItemID ** is the item id of the new custom item plus it also used for the asset image should use the same name as the itemID.
+* **ItemID** is the item id of the new custom item plus it also used for the asset image should use the same name as the itemID.
 * **Amountcrafted:** is the number of the custom item that is crafted when you craft it 
 * **LinkeditemedID:** this is ether a real in game item or a customitem depending what you put when you craft it, it gives you that linked item .
 * **Required:** is how many of the ingredient is need when crafting
