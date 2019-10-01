@@ -9,6 +9,7 @@ This is used to modify a recipe that already is in the game to whatever you want
 * **Required:** is how many of the ingredient is need when crafting
 
 **Adding Ingredients **
+
 ![](https://i.imgur.com/S7cZHE1.jpg)
 
 * To add more you need to have the right itemid and the right formatting 
