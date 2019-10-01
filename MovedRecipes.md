@@ -9,7 +9,7 @@ Example 1 hidden
 Example 2 Moved 
 ![](https://i.imgur.com/HKBrlaa.jpg)
 Example 3 Copied 
-https://i.imgur.com/7XGQsSS.jpg
+![](https://i.imgur.com/7XGQsSS.jpg)
 * **ItemID** is the item id of the new custom item plus it also used for the asset image should use the same name as the itemID.
 
 * **OldPath** : this is where the item your trying to hide , move , or copy is originally located in the fabricator.
