@@ -35,6 +35,7 @@ Making the asset for our custom item we just have to make sure the name of the a
 
 Once you have your image with the correct name as the ItemID now we need to drop it into the Asset folder. 
 Folder layout for publishing 
+
 ![](https://i.imgur.com/hPhEGcH.jpg)
 
 Once you're finished your cc2 txt doc will go into the WorkingFiles.
