@@ -1,5 +1,5 @@
 
-ModifiedRecipes
+**ModifiedRecipes**
 This is used to modify a recipe that already is in the game to whatever you want to use to craft it.
 ![](https://i.imgur.com/9whX9Z9.jpg)
 
@@ -10,6 +10,7 @@ This is used to modify a recipe that already is in the game to whatever you want
 
 **Adding Ingredients **
 ![](https://i.imgur.com/S7cZHE1.jpg)
+
 * To add more you need to have the right itemid and the right formatting 
 * (itemid: ; Required:1;),
 * (itemid: ; Required:1;),
