@@ -1,5 +1,5 @@
   * [What is Customcraft 2](What-is-Customcraft-2)
-  * [Understanding Customcraft 2](Understanding-Customcraft-2)
+  ** [Understanding Customcraft 2](Understanding-Customcraft-2)
   * [Where can I find everything](Where-can-I-find-everything)
   * [Where do I find crafting paths](Where-do-I-find-crafting-paths)
   * [AliasRecipes](AliasRecipes)
