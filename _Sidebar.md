@@ -7,10 +7,10 @@
    * [Creating An AliasRecipe](Creating-An-AliasRecipe)
    * [Multiples of the same recipes](Multiples-of-the-same-recipes)
   
-  * [AddedRecipes](AddedRecipes)
-  * [MovedRecipes](MovedRecipes)
-  * [Modified Recipes](Modified-Recipes)
-  * [CustomFoods](CustomFoods)
+[AddedRecipes](AddedRecipes)
+[MovedRecipes](MovedRecipes)
+[Modified Recipes](Modified-Recipes)
+[CustomFoods](CustomFoods)
 
 [CustomFabricator](CustomFabricator)
    * [What goes into the Customfabricator](What-goes-into-the-Customfabricator)
