@@ -1,7 +1,7 @@
 Welcome how to Customcraft2 wiki!
 	
 * * 1.       What is Customcraft 2 
-* * 2.  	 Understanding customcraft 2 
+* * 1.2.  	 Understanding customcraft 2 
 * * 4.       Where can I find everything
 * * 5.       Where do I find crafting paths
 * * 6.  	 AliasRecipes
