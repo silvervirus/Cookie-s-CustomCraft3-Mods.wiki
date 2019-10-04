@@ -1,7 +1,7 @@
 Completely reshape the crafts of Subnautica as you wish. Or create your own new items. No coding required! 
 
 Currently Supported Features
-For full details of current features, check the auto-generated README file.
+
 
     Modify existing crafting recipes.
     Add your own crafting recipes for items normally not crafted.
