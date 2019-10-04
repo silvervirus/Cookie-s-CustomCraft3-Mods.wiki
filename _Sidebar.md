@@ -8,8 +8,11 @@
    * [Multiples of the same recipes](Multiples-of-the-same-recipes)
   
 [AddedRecipes](AddedRecipes)
+
 [MovedRecipes](MovedRecipes)
+
 [Modified Recipes](Modified-Recipes)
+
 [CustomFoods](CustomFoods)
 
 [CustomFabricator](CustomFabricator)
