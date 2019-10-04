@@ -5,8 +5,8 @@ Welcome how to Customcraft2 wiki!
 * * 4.       Where can I find everything
 * * 5.       Where do I find crafting paths
 * * 6.  	 AliasRecipes
-* * 7        Creating An AliasRecipe
-* * 8        Multiples of the same recipes
+* * 7.        Creating An AliasRecipe
+* * 8.        Multiples of the same recipes
 * * 9.  	 AddedRecipes
 * * 10.  	 MovedRecipes
 * * 11.  	 ModifiedRecipes
