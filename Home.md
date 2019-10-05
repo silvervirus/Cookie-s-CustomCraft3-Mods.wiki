@@ -23,7 +23,8 @@ Welcome how to Customcraft2 wiki!
    * [Understanding Paths](Understanding-Paths)
    
 
-*[Extra Features for Customcraft2](Extra-Features-for-Customcraft2)
+
+[Extra Features for Customcraft2](Extra-Features-for-Customcraft2)
    * [CustomSizes](CustomSizes)
    * [CustomFragments](CustomFragments)
    * [CustomBioFuels](CustomBioFuels)
