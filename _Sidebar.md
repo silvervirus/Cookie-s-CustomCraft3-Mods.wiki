@@ -19,7 +19,7 @@
    * [What goes into the Customfabricator](What-goes-into-the-Customfabricator)
    * [Understanding CustomTabs](Understanding-CustomTabs)
    * [Understanding Paths](Understanding-Paths)
-   * [Understanding logs] (Understanding-logs)
+   * [Understanding logs](Understanding-logs)
 [Extra Features for Customcraft2](Extra-Features-for-Customcraft2)
    * [CustomSizes](CustomSizes)
    * [CustomFragments](CustomFragments)
