@@ -1,7 +1,3 @@
-
-
-
-
 **AddedRecipes**
 This is used to add a crafting recipe for items that are in the game but you can't craft.
 
@@ -18,4 +14,4 @@ As you see the nutrientblock is in the game but you can't craft it using added r
 * **Path** : is the path in the fabricator which is ether a real in game path or a customtab path must be entered correctly.
 * **Forceunlockatstart** : adding a no makes it not unlock at the start which you will have to use unlock by to have it unlock with something. using a yes will have it unlocked at the start .
 
-Note: only items that are in the game but you can't craft them can use added recipes.
+> Note: `Addedrecipes` is _only_ for vanilla items already in the game but that can't be crafted normally.
