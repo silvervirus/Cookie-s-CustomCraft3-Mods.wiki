@@ -25,4 +25,4 @@ Here is what the formatting for alias recipe
 * Path : is the path in the fabricator which is ether a real in game path or a customtab path must be entered correctly.
 * **Forceunlockatstart** : adding a no makes it not unlock at the start using a yes will have it unlocked at the start .
 * **Unlockedby** : whatever itemid you use here whenever you unlock that select item it will unlock you custom item.
-
+* **FunctionalID**:ItemID : what ever itemid you want that new item model to look like.
