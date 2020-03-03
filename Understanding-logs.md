@@ -1,4 +1,7 @@
 **how to find the player.log**
+**appdata folder**
+
+![](https://i.imgur.com/W53nokK.jpg)
 
 **appdata folder**
 
