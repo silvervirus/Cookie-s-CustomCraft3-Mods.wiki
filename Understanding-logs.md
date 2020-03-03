@@ -1,16 +1,23 @@
-**how to find the output.log**
+**how to find the player.log**
 
-**subnautica folder**
+**appdata folder**
 
-![](https://i.imgur.com/MZwzMg0.jpg)
+![](https://i.imgur.com/9cHSsGf.jpg)
 
-**subanutica_data**
+**locallow**
 
-![](https://i.imgur.com/JY5aE5a.jpg)
+![](https://i.imgur.com/DQZJwL0.jpg)
 
-**output.log** 
+**unknownworlds** 
 
-![](https://i.imgur.com/dzF6t58.jpg)
+![](https://i.imgur.com/z91Au5o.jpg)
+
+**subnautica** 
+
+![](https://i.imgur.com/bVStgOR.jpg)
+**Player.log** 
+
+![](https://i.imgur.com/qrfvDCY.jpg)
 
 **The log**
   when you having errors in your customcraft2 mod items not showing up or tabs not there, and items not moving or being hidden. the logs can help you understand what the problem is most of the time. 
