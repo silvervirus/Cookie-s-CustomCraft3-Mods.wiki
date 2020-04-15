@@ -7,7 +7,7 @@ Welcome how to Customcraft2 wiki!
    
 [AliasRecipes](AliasRecipes)
    * [Creating An AliasRecipe](Creating-An-AliasRecipe)
-   * [Multiples of the same recipes](Multiples-of-the-same-recipes)
+   * [Multiples of the same recipes](Multiples-of-the-same-recipe)
   
 [AddedRecipes](AddedRecipes)
 
