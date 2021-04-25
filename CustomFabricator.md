@@ -13,6 +13,7 @@ Takes everything you can do in custom craft 2 and puts in it its own custom fabr
 
 * **CustomCraftingTabs:** this is where you set up your tabs for your custom items . 
 Parent , Child , sub child. **Example** Parent TESTTAB CHILD TAB SUBCHILD T so testtab would go first and then tab would go second and then T would go last. 
+
 * **What can go in a custom fabricator?**
  Everything to be added to the custom fabricator's crafting tree must be specified as a list inside the custom fabricator entry.
     Every entry will still need to specify a full path that includes the new fabricator as the starting point for the path.
