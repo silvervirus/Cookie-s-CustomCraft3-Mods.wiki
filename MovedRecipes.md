@@ -18,4 +18,4 @@ Example 3 Copied
 
 * **Copied** : When you set Copied to YES, the crafting node will be to the new path while leaving the old one untouched.
 
-* **Note**: getting any of the Paths work will leave the fabricator your trying to hidden, copy, or move complete unusable .  
+* **Note**: getting any of the Paths wrong can leave the fabricator you're trying to modify complete unusable.  
