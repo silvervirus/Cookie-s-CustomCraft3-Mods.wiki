@@ -1,27 +1,11 @@
-**how to find the player.log**
-**appdata folder**
-
-![](https://i.imgur.com/W53nokK.jpg)
-
-**appdata folder**
-
-![](https://i.imgur.com/9cHSsGf.jpg)
-
-**locallow**
-
-![](https://i.imgur.com/DQZJwL0.jpg)
-
-**unknownworlds** 
-
-![](https://i.imgur.com/z91Au5o.jpg)
-
-**subnautica** 
-
-![](https://i.imgur.com/bVStgOR.jpg)
-**Player.log** 
-
-![](https://i.imgur.com/qrfvDCY.jpg)
-
+**how to find the your logs**
+--
+**Bepinex**
+![](https://i.yourimageshare.com/8cDCZGBsQs.webp)
+--
+**LogOutPut.log**
+![](https://i.yourimageshare.com/ynIc6KU4rm.webp)
+--
 **The log**
   when you having errors in your customcraft2 mod items not showing up or tabs not there, and items not moving or being hidden. the logs can help you understand what the problem is most of the time. 
 
