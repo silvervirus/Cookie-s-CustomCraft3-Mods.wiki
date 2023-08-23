@@ -9,23 +9,23 @@ The original crafting paths can be found within in the originalrecipes folder un
 
 **Example 3 contents of craftingpaths.txt**
 
-** 2.0 **
+**2.0**
 
 ***
 
-** Mobile Vehicle Bay **
+ **Mobile Vehicle Bay**
 > 
 Constructor
 Constructor/Vehicles
 Constructor/Rocket
 
 ***
-** Cyclops Fabricator **
+**Cyclops Fabricator**
 > 
 CyclopsFabricator
 
 ***
-** Fabricator **
+**Fabricator**
 > 
 Fabricator
 Fabricator/Resources
@@ -42,12 +42,12 @@ Fabricator/Personal/Tools
 Fabricator/Machines
 
 ***
-** Scanner Room **
+**Scanner Room**
 > 
 MapRoom
 
 ***
-** Vehicle Upgrade Console **
+**Vehicle Upgrade Console**
 > 
 SeamothUpgrades
 SeamothUpgrades/CommonModules
@@ -56,14 +56,14 @@ SeamothUpgrades/ExosuitModules
 SeamothUpgrades/CommonModules
 
 ***
-** Modification Station **
+**Modification Station**
 > 
 Workbench
 
 ***
-** Legacy **
+**Legacy**
 ***
-** Modification Station **
+**Modification Station**
 > 
 Workbench
 Workbench/KnifeMenu
