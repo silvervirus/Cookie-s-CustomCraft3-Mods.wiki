@@ -24,4 +24,4 @@
 * **Customfoods**
 * This is used to make custom foods in the game of Subnautica with custom stats for food and water
 * **CustomFabricator**
-* Takes everything you can do in custom craft 2 and puts in it its own custom fabricator that can also have custom colors on the fabricator.
+* Takes everything you can do in customcraft 3 and puts in it its own custom fabricator that can also have custom colors on the fabricator.
