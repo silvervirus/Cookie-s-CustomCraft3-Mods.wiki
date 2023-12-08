@@ -1,7 +1,7 @@
-Welcome how to Customcraft2 wiki!
+Welcome how to Customcraft3 wiki!
 	
-[What is Customcraft 2](What-is-Customcraft-2)
-  * [Understanding Customcraft 2](Understanding-Customcraft-2)
+[What is Customcraft 3](What-is-Customcraft-2)
+  * [Understanding Customcraft 3](Understanding-Customcraft-2)
   * [Where can I find everything](Where-can-I-find-everything)
   * [Where do I find crafting paths](Where-do-I-find-crafting-paths)
    
@@ -22,7 +22,7 @@ Welcome how to Customcraft2 wiki!
    * [Understanding CustomTabs](Understanding-CustomTabs)
    * [Understanding Paths](Understanding-Paths)
 
-[Extra Features for Customcraft2](Extra-Features-for-Customcraft2)
+[Extra Features for Customcraft3](Extra-Features-for-Customcraft3)
    * [CustomSizes](CustomSizes)
    * [CustomFragments](CustomFragments)
    * [CustomBioFuels](CustomBioFuels)
