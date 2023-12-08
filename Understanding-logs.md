@@ -7,7 +7,7 @@
 ![](https://i.yourimageshare.com/ynIc6KU4rm.webp)
 --
 **The log**
-  when you having errors in your customcraft2 mod items not showing up or tabs not there, and items not moving or being hidden. the logs can help you understand what the problem is most of the time. 
+  when you having errors in your customcraft3 mod items not showing up or tabs not there, and items not moving or being hidden. the logs can help you understand what the problem is most of the time. 
 
 --
 
