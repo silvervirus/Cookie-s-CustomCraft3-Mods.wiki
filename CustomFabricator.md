@@ -1,5 +1,5 @@
 **CustomFabricator**
-Takes everything you can do in custom craft 2 and puts in it its own custom fabricator that can also have custom colors on the fabricator.
+Takes everything you can do in customcraft 3 and puts in it its own custom fabricator that can also have custom colors on the fabricator.
 
 # Custom Fabricator#
 # Check the OriginalRecipes folder for pda Locations for your Custom Fabricator. #
