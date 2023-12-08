@@ -1,5 +1,5 @@
 **CustomSizes:**
-This is used to customize the size of in game items and also custom items added by customcraft2.
+This is used to customize the size of in game items and also custom items added by customcraft3.
 
 ![](https://i.imgur.com/2yjUiu9.jpg)
 
