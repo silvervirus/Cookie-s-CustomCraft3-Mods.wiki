@@ -1,12 +1,12 @@
 
 
 
-**Types of Recipes you can use in customcraft 2**
+**Types of Recipes you can use in customcraft 3**
 
 * **CustomTabs** 
  This is used to create the customtabs used in the paths .
 * **CustomSizes:**
- This is used to customize the size of in game items and also custom items added by customcraft2.
+ This is used to customize the size of in game items and also custom items added by customcraft3.
 * **CustomFragments**
  This can be used only on in game items to change the number of fragments needed to scan before its unlocked.
 * **CustomBioFuels**
@@ -22,5 +22,5 @@
 * **Customfoods**
  This is used to make custom foods in the game of Subnautica with custom stats for food and water
 * **CustomFabricator**
- Takes everything you can do in custom craft 2 and puts in it its own custom fabricator that can also have custom colors on the fabricator.
+ Takes everything you can do in customcraft 3 and puts in it its own custom fabricator that can also have custom colors on the fabricator.
 
