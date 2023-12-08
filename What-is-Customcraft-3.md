@@ -19,7 +19,7 @@ Currently Supported Features
     Now easier to combine custom crafts from different sources. Just drop them all in the WorkingFiles folder.
     Now compatible with all modded items created using SMLHelper. Just remember to add the mod you want to the "LoadAfter" mod.json list.
 Created by
-PrimeSonic
+PrimeSonic updated by MrPurple
 
 
 
