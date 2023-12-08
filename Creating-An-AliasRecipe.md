@@ -14,7 +14,7 @@ This will help you with already ingame paths.
 
 ![](https://i.imgur.com/CgTlKGk.jpg)
 
-If you see that ); at the end of the file this is for closing your recipes always used for the last entry of your customcraft2 file.
+If you see that ); at the end of the file this is for closing your recipes always used for the last entry of your customcraft3 file.
 
 If your adding more to your alias recipe each new recipe will end in ), 
 Making the asset for our custom item we just have to make sure the name of the asset is chopstick 
@@ -24,4 +24,4 @@ Folder layout for publishing
 
 ![](https://i.imgur.com/hPhEGcH.jpg)
 
-Once you're finished your cc2 txt doc will go into the WorkingFiles.
+Once you're finished your cc3 txt doc will go into the WorkingFiles.
