@@ -1,5 +1,5 @@
-[What is Customcraft 2](What-is-Customcraft-2)
-  * [Understanding Customcraft 2](Understanding-Customcraft-2)
+[What is Customcraft 3](What-is-Customcraft-3)
+  * [Understanding Customcraft 3](Understanding-Customcraft-3)
   * [finding ItemID's](Where-can-I-find-everything)
   * [finding crafting paths](Where-do-I-find-crafting-paths)
    
@@ -20,7 +20,7 @@
    * [Understanding CustomTabs](Understanding-CustomTabs)
    * [Understanding Paths](Understanding-Paths)
    
-[Extra Features for Customcraft2](Extra-Features-for-Customcraft2)
+[Extra Features for Customcraft3](Extra-Features-for-Customcraft3)
    * [CustomSizes](CustomSizes)
    * [CustomFragments](CustomFragments)
    * [CustomBioFuels](CustomBioFuels)
