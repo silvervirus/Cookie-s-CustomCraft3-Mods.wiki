@@ -20,4 +20,4 @@ This is used to modify a recipe that already is in the game or loaded by mods. t
 * (itemid: ; Required:1;),
 * (itemid: ; Required:1;),
 * (itemid: ; Required:1;),
-* (itemid: ; Required:1;); <-------- this closes the ingredients so cc2 knows it’s the last one. 
+* (itemid: ; Required:1;); <-------- this closes the ingredients so cc3 knows it’s the last one. 
