@@ -74,5 +74,10 @@
 **example 11 fix for missing semicolon** 
 
 ![](https://i.imgur.com/1DXkWkv.jpg)
-
- 
+---
+**example 11 Message in Log **
+<Error reported: Unknown key value: 'Hieght'
+Current text in buffer: Hieght:1> 
+---
+**example 11 fix for misspelling** 
+<Change Hieght to Height> 
