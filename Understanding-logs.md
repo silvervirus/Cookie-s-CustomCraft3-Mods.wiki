@@ -81,4 +81,5 @@
 `Current text in buffer: Hieght:1`
 ---
 **example 11 fix for misspelling** 
+---
 `Change Hieght to Height`
