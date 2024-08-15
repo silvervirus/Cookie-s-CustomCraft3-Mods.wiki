@@ -83,3 +83,52 @@
 **example 11 fix for misspelling** 
 ---
 `Change Hieght to Height`
+
+** example 12 Fix Missing Closing Semicolon **
+---
+** example 12 message in Log **
+---
+[Warning:CustomCraft3] File 'CustomTabs.txt' was parsed but no entries were found
+[Warning:CustomCraft3] File 'ShallowsSalad.txt' was parsed but no entries were found
+---
+** example 12 fix for error **
+---
+** Add a SemiColon **
+---
+`CustomCraftingTabs: `
+`(`
+    `TabID: Salads;` <--- is the Sprite name as well so you need a Salads.png in the assets folder. 
+    `DisplayName: "Alterra Sanctioned Salads";`
+    `SpriteItemID: ShallowsSalad;`
+    `ParentTabPath: Fabricator/Survival;`
+`); <---- this closes the File and should now load`
+---
+`CustomFoods:`
+`(`
+    `ItemID: ShallowsSalad;`
+    `DecayRateMod: 0; `
+    `DisplayName: "Shallows Salad";`
+    `Tooltip: "A salad made from a variety of flora found in the safe shallows.";`
+    `AmountCrafted: 1;`
+    `Ingredients: `
+    `(`
+        `ItemID: PurpleTentacleSeed;`
+        `Required: 1;`
+    `),`
+    `(`
+        `ItemID: PurpleFanSeed;`
+        `Required: 1;`
+    `),`
+    `(`
+        `ItemID: BluePalmSeed;`
+        `Required: 1;`
+    `);`
+    `Path: Fabricator/Survival/Salads;`
+    `FoodValue:25;`
+    `WaterValue:15;`
+    `ForceUnlockAtStart: NO;`
+
+`); <--- same add the semicolon and it should load`
+
+
+ 
